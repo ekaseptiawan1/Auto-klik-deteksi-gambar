@@ -82,7 +82,7 @@ class WebSearchActivity : Activity() {
         }, params(WRAP))
         addressInput = EditText(this).apply {
             hint = "Alamat website, contoh: https://example.com"
-            singleLine = true
+            setSingleLine(true)
             inputType = android.text.InputType.TYPE_TEXT_VARIATION_URI
         }
         root.addView(addressInput, params(WRAP))
