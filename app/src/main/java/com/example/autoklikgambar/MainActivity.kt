@@ -42,7 +42,7 @@ class MainActivity : ComponentActivity() {
                 putExtra(ScreenCaptureService.EXTRA_INTERVAL, intervalInput.text.toString().toLongOrNull()?.coerceIn(300, 10000) ?: 1000L)
             }
             if (Build.VERSION.SDK_INT >= 26) startForegroundService(service) else startService(service)
-            status.text = "Pemindaian dimulai."
+            status.text = "Pemindaian berjalan. Tekan tombol melayang untuk mulai auto klik."
         } else status.text = "Izin rekam layar tidak diberikan."
     }
 
@@ -54,7 +54,7 @@ class MainActivity : ComponentActivity() {
         }
         root.addView(TextView(this).apply { text = "AUTO KLIK DETEKSI GAMBAR"; textSize = 22f; gravity = Gravity.CENTER }, params())
         root.addView(TextView(this).apply {
-            text = "Pilih gambar contoh, aktifkan layanan aksesibilitas, lalu mulai pemindaian layar."
+            text = "Pilih gambar target dan mulai pemindaian. Gunakan tombol melayang MULAI AUTO KLIK untuk mengaktifkan atau menghentikan ketukan otomatis saat gambar terdeteksi."
             textSize = 15f
         }, params())
         addButton("1. PILIH GAMBAR TARGET") { picker.launch(arrayOf("image/*")) }
