@@ -57,6 +57,7 @@ class MainActivity : ComponentActivity() {
             text = "Pilih gambar target dan mulai pemindaian. Gunakan tombol melayang MULAI AUTO KLIK untuk mengaktifkan atau menghentikan ketukan otomatis saat gambar terdeteksi."
             textSize = 15f
         }, params())
+        addButton("BUKA PENCARIAN ELEMEN WEBSITE") { startActivity(Intent(this, WebSearchActivity::class.java)) }
         addButton("1. PILIH GAMBAR TARGET") { picker.launch(arrayOf("image/*")) }
         addButton("2. AKTIFKAN IZIN KETUK") { startActivity(Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS)) }
         val thresholdText = TextView(this).apply { text = "Kemiripan minimum: 88%" }
