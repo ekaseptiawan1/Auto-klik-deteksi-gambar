@@ -1,6 +1,6 @@
 package com.example.autoklikgambar
 
-import android.app.Activity
+import androidx.activity.ComponentActivity
 import android.content.Context
 import android.content.Intent
 import android.media.projection.MediaProjectionManager
@@ -18,7 +18,7 @@ import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 
-class MainActivity : Activity() {
+class MainActivity : ComponentActivity() {
     private var targetUri: Uri? = null
     private lateinit var status: TextView
     private lateinit var intervalInput: EditText
