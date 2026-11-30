@@ -1,0 +1,1 @@
+# Auto-klik-deteksi-gambar
