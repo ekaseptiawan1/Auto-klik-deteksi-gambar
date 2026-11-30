@@ -92,7 +92,7 @@ class WebSearchActivity : Activity() {
         }, params(WRAP))
         searchInput = EditText(this).apply {
             hint = "Teks tombol, contoh: Login atau Lanjutkan"
-            singleLine = true
+            setSingleLine(true)
         }
         root.addView(searchInput, params(WRAP))
         root.addView(Button(this).apply {
